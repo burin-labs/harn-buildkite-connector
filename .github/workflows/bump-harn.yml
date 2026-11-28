@@ -20,9 +20,9 @@ permissions:
 jobs:
   bump:
     if: github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.ref == 'refs/heads/main')
-    uses: burin-labs/harn/.github/workflows/bump-harn.yml@1c3c1654ca3111cdb7d011672eb22056097f39ec
+    uses: burin-labs/harn/.github/workflows/bump-harn.yml@a90460ebe2dbdfbacc9c23238f01ed9be9239528
     with:
-      orchestration-sha: 1c3c1654ca3111cdb7d011672eb22056097f39ec
+      orchestration-sha: a90460ebe2dbdfbacc9c23238f01ed9be9239528
       version: ${{ inputs.version }}
       pr-title: "[CI] Bump Harn runtime"
       validate-command: harn package verify .
